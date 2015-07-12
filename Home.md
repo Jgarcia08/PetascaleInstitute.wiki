@@ -1,4 +1,4 @@
-# Welcome to the PetascaleInstitute!
+# Welcome to the Petascale Institute Workshop!
 
 This repository was created with the intention of sharing to 
 the public my experience at the Petascale Institute at the 

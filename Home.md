@@ -1,4 +1,4 @@
-# Welcome to the PetascaleInstitute wiki!
+# Welcome to the PetascaleInstitute!
 
 This repository was created with the intention of sharing to 
 the public my experience at the Petascale Institute at the 

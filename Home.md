@@ -30,8 +30,8 @@ Below is a guide to learn the basics of how to submit jobs.
 
 ### First, SSH into Blue Waters (steps are different depending on type of account, either training or regular account):
 
-  * $ssh [your username]@bwbay.ncsa.illinois.edu  	or
-  * $ssh [your username]@bw.ncsa.illinois.edu
+    ` $ssh [your username]@bwbay.ncsa.illinois.edu  	or`
+     `$ssh [your username]@bw.ncsa.illinois.edu`
 
   * Password: [enter your password here]
 

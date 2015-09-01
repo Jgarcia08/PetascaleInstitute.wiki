@@ -51,7 +51,7 @@ Below is a guide to learn the basics of how to submit jobs.
 * **b.	Resource lists:
    * i.	This is where you request the number of nodes, type of nodes, number of processors, amount of time required, and more. One example for an interactive mode:
 
-   * $qsub -I –l nodes=1:ppn=[32 / 16]:[xk / xe] \
+    $qsub -I –l nodes=1:ppn=[32 / 16]:[xk / xe] \
 			 -l walltime=1:00:00
 
    * ii. For batch files:
@@ -155,7 +155,7 @@ a. vi is a simple text editor that is available on blue waters and all Unix-base
 * $vi			or
 * $vi [file name]
 
-### b. vi has two basic modes:
+b. vi has two basic modes:
 * i. Command mode, keyboard presses will be executed as commands. The default mode that vi starts in. To enter command mode, press ESC.
 
 * ii.	Insert mode, keyboard presses will be insert or edit text in the file. To enter insert mode, press ‘i’ on the keyboard.

@@ -28,7 +28,7 @@ Below is a guide to learn the basics of how to submit jobs.
 
 # A Very Basic Blue Waters Workflow Guide
 
-## First, SSH into Blue Waters (steps are different depending on type of account, either training or regular account):
+### First, SSH into Blue Waters (steps are different depending on type of account, either training or regular account):
 
   * $ssh [your username]@bwbay.ncsa.illinois.edu  	or
   * $ssh [your username]@bw.ncsa.illinois.edu
@@ -70,8 +70,8 @@ cd $PBS_O_WORKDIR
 aprun ./[name of program]		
 
 
-* **4.	Running your job:
-* a.On an interactive session:
+### 4.	Running your job:
+ a.On an interactive session:
 
 * $aprun  –n [number of processes] ./[name of program]
 * b.	In a batch file:

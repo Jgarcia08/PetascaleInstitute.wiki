@@ -42,21 +42,21 @@ Below is a guide to learn the basics of how to submit jobs.
 a.There are two different ways to request resources:
    * Interactively (allows you to submit jobs and see output immediately):
 
-     $ qsub –I [resource list]
+     `$ qsub –I [resource list]`
 
    * ii. Batch:
 
-    $qsub [batch script file].pbs
+   ` $qsub [batch script file].pbs`
 
 b.	Resource lists:
    * i.	This is where you request the number of nodes, type of nodes, number of processors, amount of time required, and more. One example for an interactive mode:
 
-    $qsub -I –l nodes=1:ppn=[32 / 16]:[xk / xe] \
-			 -l walltime=1:00:00
+    `$qsub -I –l nodes=1:ppn=[32 / 16]:[xk / xe] \`
+			 `-l walltime=1:00:00`
 
    * ii. For batch files:
 
-    #PBS  -l [resource list]
+  `  #PBS  -l [resource list]`
 
 c.Batch files: (Allows you to request resources that will run without direct intervention and waste less of your computing time)
 * i. Basic structure of a PBS file:
@@ -67,16 +67,16 @@ c.Batch files: (Allows you to request resources that will run without direct int
     `#PBS -o [pathname of output file]`
     `#PBS -e [pathname of error file]`
 
-aprun ./[name of program]		
+    `aprun ./[name of program]		`
 
 
 ### 4.	Running your job:
  a.On an interactive session:
 
-* $aprun  –n [number of processes] ./[name of program]
-* b.	In a batch file:
+`    $aprun  –n [number of processes] ./[name of program]`
 
-* aprun  –n [number of processes] ./[name of program]
+b. In a batch file:
+`aprun  –n [number of processes] ./[name of program]`
 
 ### 5.	After the job has been submitted, you will see the job ID of your job appear at the command line. Example of a job submission (through batch):
 
@@ -85,8 +85,8 @@ Job submitted to account: jt4
 
 ### 6.	Checking the status of your jobs will be critical (It also allows you to check what job ID you received):
 
-* $qstat -u [your username]			or
-* $qstat -u `whoami`				(if you don’t know your username) 
+   ` $qstat -u [your username]			or`
+    `$qstat -u `whoami`				(if you don’t know your username) `
 
 ### 7.	When your job has finished (Q in stat indicates a queued job, R indicates a running job, and C indicates a completed job):
 
@@ -101,91 +101,94 @@ a. Compiling your programs may depend on if you are using CUDA, MPI, openMP, ope
 
 * i.	Once you have finished editing your .c file, use the CRAY C compiler to compile your program with the following flags:
 
-* $cc -o [program name] [program name].c –l[libraries]
+  `  $cc -o [program name] [program name].c –l[libraries]`
 
 * ii.	This will create a file named [program name]. 
+
 b.	If you are using openACC, you may need to add:
 
-$Module load craype-accel-nvidia35 
-–h pragma=acc  				(add this to compiler line before -o flag)
+ `  $Module load craype-accel-nvidia35 `
+   `–h pragma=acc  	`			(add this to compiler line before -o flag)
 
 c.	When using openMP, remember to set the number of threads:
-export OMP_NUM_THREADS=[number of threads]
+  ` export OMP_NUM_THREADS=[number of threads]`
 
 d.	If you are using CUDA, you may need to compile your CUDA section separately, then link the CUDA to your main program
 
-$nvcc -o [program name].o -c [program name].cu
-$CC -o [program name] [program name].o [program name].c
+`   $nvcc -o [program name].o -c [program name].cu`
+   `$CC -o [program name] [program name].o [program name].c`
 
 ### 9.	Makefiles:
 a. Makefiles are a way of automating the compilation process, and ensuring that all dependencies and flags are set properly every time you compile.
 b. Basic structure of a makefile: (example):
 
-all:
-	make
-[program name]: [program name].c
-	CC –o  [program name] [program name].c
-clean:
-	rm –rf [program name]
+`    all:`
+	    `make`
+                  `[program name]: [program name].c`
+	          `CC –o  [program name] [program name].c`
+    `clean:`
+	           `rm –rf [program name]`
 
 ### 10. Performance Testing:
 a. This guide will talk briefly about the GNU Profiler (gprof). First swap the environment to the GNU programming environment:
 
-$module swap PrgEnv-cray PrgEnv-gnu
+    ` $module swap PrgEnv-cray PrgEnv-gnu`
 
 b. Compile a program with the –pg and –g options enabled: (this enables profiling)
 
-* $gcc –pg –g –o [program name] [program name].c
+   ` $gcc –pg –g –o [program name] [program name].c`
 
 c. Now we actually run our program to generate the profiling info:
 
-* $ ./[program name]
+`    $ ./[program name]`
 
 d. This generates a file called “gmon.out”. Now we use gprof to visualize the profiling data, additionally providing it another run of the program to give it more data:
 
-* $gprof ./[program name] gmon.out > profiling_data
+`    $gprof ./[program name] gmon.out > profiling_data`
 
 e. Then, we can see the final data by using less:
 
-* $less profiling_data
+`   $less profiling_data`
 
 ### 11.	Editing a file using a text editor (vi):
 a. vi is a simple text editor that is available on blue waters and all Unix-based systems. It can invoked simple by typing:
 
-* $vi			or
-* $vi [file name]
+`    $vi			or`
+    `$vi [file name]`
 
 b. vi has two basic modes:
 * i. Command mode, keyboard presses will be executed as commands. The default mode that vi starts in. To enter command mode, press ESC.
 
 * ii.	Insert mode, keyboard presses will be insert or edit text in the file. To enter insert mode, press ‘i’ on the keyboard.
 
-* c.	In command mode, you can use the direction keys to move through the file, or use:
+c.	In command mode, you can use the direction keys to move through the file, or use:
 * i.	Ctrl-f to move up one screen through the file.
 * ii.	Ctrl-b to move down one screen through the file.
 * iii.	‘gg’ to move to the top of the file.
 * iv.	
+
 d.	In command mode, you can use keyboard presses to edit:
 * i.	‘dd’ will remove an entire line
 * ii.	‘yy’ will yank a line, and p will place the yanked line where your cursor is located.
 * iii.	‘u’ will undo the last change you made 
 
-* e.	In command mode, to close and save files:
+e.	In command mode, to close and save files:
 * i.	‘:w’ will write the file to disk but not quit
 * ii.	‘:wq’ will write the file to disk and quit
 * iii.	‘:q!’ will quit without saving  (useful if you made unwanted edits)
 
-f.	In command mode, you can navigate to a line by pressing 
+f. In command mode, you can navigate to a line by pressing 
 
-* ‘:[line to navigate to]’
+    ‘:[line to navigate to]’
 
-g.	In command mode, searching for a pattern is relatively painless:
+g. In command mode, searching for a pattern is relatively painless:
 
-* ‘/[pattern to search for]’
-
-
+    ‘/[pattern to search for]’
 
 
 
 
 
+
+
+``

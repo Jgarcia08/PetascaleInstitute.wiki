@@ -13,14 +13,18 @@ and data power of Blue Waters to tackle a wide range of challenging problems.
 If you are interested in learning more about Blue Waters please go to
 https://bluewaters.ncsa.illinois.edu/.
 
-During the first week I learned how to submit a job to Blue Waters, how to differentiate
+During the first week I learned how to submit a job to Blue Waters, how to differentiate 
 between a serial program and a program running in parallel through the use
-of OpenMP and MPI. If you want to learn more about OpenMP go to http://bisqwit.iki.fi/story/howto/openmp/ 
-or MPI https://computing.llnl.gov/tutorials/mpi/. 
+of OpenMP and MPI. 
 
-When submitting a job at a supercomputer you need to specify if it is an interactive session, the number of 
-nodes you need as well as the wall-time which is the amount of time you want to use the supercomputing.  
-Below is a guide to learn the basics of how to submit a job.  
+If you want to learn more visit the following websites.
+For OpenMP go to http://bisqwit.iki.fi/story/howto/openmp/.
+For MPI go to https://computing.llnl.gov/tutorials/mpi/. 
+
+When submitting a job on a supercomputer you need to specify if it is an interactive session, the number of 
+nodes you need as well as the wall-time, which is the amount of time you want to use the supercomputer.  
+
+Below is a guide to learn the basics of how to submit jobs.  
 
 A Very Basic Blue Waters Workflow Guide
 
@@ -180,7 +184,7 @@ $module swap PrgEnv-cray PrgEnv-gnu
 
 * ‘/[pattern to search for]’
 
-I will keep documenting this repository during my free time. 
+
 
 
 

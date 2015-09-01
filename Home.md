@@ -17,7 +17,7 @@ During the first week I learned how to submit a job to Blue Waters, how to diffe
 between a serial program and a program running in parallel through the use
 of OpenMP and MPI. 
 
-If you want to learn more visit the following websites.
+If you want to learn more please visit the following websites:
 For OpenMP go to http://bisqwit.iki.fi/story/howto/openmp/.
 For MPI go to https://computing.llnl.gov/tutorials/mpi/. 
 
@@ -26,7 +26,7 @@ nodes you need as well as the wall-time, which is the amount of time you want to
 
 Below is a guide to learn the basics of how to submit jobs.  
 
-A Very Basic Blue Waters Workflow Guide
+# A Very Basic Blue Waters Workflow Guide
 
 * **First, SSH into Blue Waters (steps are different depending on type of account, either training or regular account):
 

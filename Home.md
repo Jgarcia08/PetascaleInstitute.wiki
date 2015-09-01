@@ -35,9 +35,9 @@ Below is a guide to learn the basics of how to submit jobs.
 
   * Password: [enter your password here]
 
-* **2. Use basic commands to change directories, display directories/files, move and copy files and directories, edit files (use basic CLI tutorial by Mubeen)
+* 2. Use basic commands to change directories, display directories/files, move and copy files and directories, edit files (use basic CLI tutorial by Mubeen)
 
-* **3. Requesting resources on Blue Waters, either XE or XK nodes:
+* 3. Requesting resources on Blue Waters, either XE or XK nodes:
 
    * a.There are two different ways to request resources:
    * Interactively (allows you to submit jobs and see output immediately):

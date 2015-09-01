@@ -61,11 +61,11 @@ b.	Resource lists:
 c.Batch files: (Allows you to request resources that will run without direct intervention and waste less of your computing time)
 * i. Basic structure of a PBS file:
 
-    #!/bin/bash
-    cd $PBS_O_WORKDIR
-    #PBS -l [resource list]
-    #PBS -o [pathname of output file]
-    #PBS -e [pathname of error file]
+   ` #!/bin/bash`
+    `cd $PBS_O_WORKDIR`
+    `#PBS -l [resource list]`
+    `#PBS -o [pathname of output file]`
+    `#PBS -e [pathname of error file]`
 
 aprun ./[name of program]		
 

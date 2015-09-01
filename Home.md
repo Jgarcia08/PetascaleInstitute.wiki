@@ -13,9 +13,7 @@ and data power of Blue Waters to tackle a wide range of challenging problems.
 If you are interested in learning more about Blue Waters please go to
 https://bluewaters.ncsa.illinois.edu/.
 
-During the first week I learned how to submit a job to Blue Waters, how to differentiate 
-between a serial program and a program running in parallel through the use
-of OpenMP and MPI. 
+During the first week I learned how to submit a job to Blue Water and how to convert a serial program into a  parallel program by utilizing OpenMP and MPI. 
 
 If you want to learn more please visit the following websites:
 For OpenMP go to http://bisqwit.iki.fi/story/howto/openmp/.

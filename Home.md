@@ -39,16 +39,16 @@ Below is a guide to learn the basics of how to submit jobs.
 
 ### 3. Requesting resources on Blue Waters, either XE or XK nodes:
 
-   * a.There are two different ways to request resources:
+a.There are two different ways to request resources:
    * Interactively (allows you to submit jobs and see output immediately):
 
-   * $ qsub –I [resource list]
+     $ qsub –I [resource list]
 
    * ii. Batch:
 
-   * $qsub [batch script file].pbs
+    $qsub [batch script file].pbs
 
-* **b.	Resource lists:
+b.	Resource lists:
    * i.	This is where you request the number of nodes, type of nodes, number of processors, amount of time required, and more. One example for an interactive mode:
 
     $qsub -I –l nodes=1:ppn=[32 / 16]:[xk / xe] \
@@ -56,16 +56,16 @@ Below is a guide to learn the basics of how to submit jobs.
 
    * ii. For batch files:
 
-#PBS  -l [resource list]
+    #PBS  -l [resource list]
 
-* ** c.	Batch files: (Allows you to request resources that will run without direct intervention and waste less of your computing time)
+c.Batch files: (Allows you to request resources that will run without direct intervention and waste less of your computing time)
 * i. Basic structure of a PBS file:
 
-#!/bin/bash
-cd $PBS_O_WORKDIR
-#PBS -l [resource list]
-#PBS -o [pathname of output file]
-#PBS -e [pathname of error file]
+    #!/bin/bash
+    cd $PBS_O_WORKDIR
+    #PBS -l [resource list]
+    #PBS -o [pathname of output file]
+    #PBS -e [pathname of error file]
 
 aprun ./[name of program]		
 

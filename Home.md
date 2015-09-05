@@ -163,7 +163,7 @@ c.	In command mode, you can use the direction keys to move through the file, or 
 * i.	Ctrl-f to move up one screen through the file.
 * ii.	Ctrl-b to move down one screen through the file.
 * iii.	‘gg’ to move to the top of the file.
-* iv.	
+	
 
 d.	In command mode, you can use keyboard presses to edit:
 * i.	‘dd’ will remove an entire line

@@ -22,7 +22,7 @@ For MPI go to https://computing.llnl.gov/tutorials/mpi/.
 When submitting a job on a supercomputer you need to specify if it is an interactive session, the number of 
 nodes you need as well as the wall-time, which is the amount of time you want to use the supercomputer.  
 
-Below is a guide to learn the basics of how to submit jobs.  
+Below is a guide to learn the basics of how to submit jobs.
 
 # A Very Basic Blue Waters Workflow Guide
 
